@@ -13,6 +13,17 @@ export default function Portfolio() {
 
     const projects = [
         {
+            title: "NFLRadar",
+            tagline: "Predictive Sports Analytics Tool",
+            tech: ["Python", "BeautifulSoup", "Pandas", "Scikit-learn", "XGBoost", "Matplotlib"],
+            description:
+                "An AI-powered NFL prediction system that forecasts game outcomes and team stats using Python, XGBoost, and 5 years of real league data.",
+            links: {
+                repo: "https://github.com/MasterBasadi/NFLRadar",
+            },
+            icon: <MonitorCogIcon className="w-6 h-6"/>,
+        },
+        {
             title: "BookTrackr",
             tagline: "Full‑stack textbook manager",
             tech: ["Java", "Spring Boot", "Thymeleaf", "PostgreSQL", "Maven"],
@@ -22,17 +33,6 @@ export default function Portfolio() {
                 repo: "https://github.com/MasterBasadi/Booktrackr",
             },
             icon: <BookOpenCheck className="w-6 h-6"/>,
-        },
-        {
-            title: "NFLRadar",
-            tagline: "Predictive Sports Analytics Tool",
-            tech: ["Python", "BeautifulSoup", "Pandas", "Scikit-learn", "XGBoost", "Matplotlib"],
-            description:
-                "NFLRadar — an AI-powered NFL prediction system that forecasts game outcomes and team stats using Python, XGBoost, and 5 years of real league data.",
-            links: {
-                repo: "https://github.com/MasterBasadi/NFLRadar",
-            },
-            icon: <MonitorCogIcon className="w-6 h-6"/>,
         },
     ];
 
