@@ -13,6 +13,17 @@ export default function Portfolio() {
 
     const projects = [
         {
+            title: "CarryCheck",
+            tagline: "VALORANT Performance Analyzer Discord Bot",
+            tech: ["Python", "EasyOCR", "OpenCV", "SciPy", "Docker", "AWS EC2"],
+            description:
+                "A Discord bot that analyzes VALORANT post-match screenshots using EasyOCR and OpenCV to extract player names, performance scores, KDA statistics, and team assignments.",
+            links: {
+                repo: "https://github.com/MasterBasadi/CarryCheck",
+            },
+            icon: <MonitorCogIcon className="w-6 h-6"/>,
+        },
+        {
             title: "NFLRadar",
             tagline: "Predictive Sports Analytics Tool",
             tech: ["Python", "BeautifulSoup", "Pandas", "Scikit-learn", "XGBoost", "Matplotlib"],
@@ -94,7 +105,9 @@ export default function Portfolio() {
                         <ul className="mt-3 grid grid-cols-2 gap-2 text-sm">
                             {[
                                 "Java", "Spring Boot", "Thymeleaf", "PostgreSQL",
-                                "Maven", "JavaScript", "Linux", "Python", "Pandas", "Scikit-learn", "XGBoost", "Matplotlib"
+                                "Maven", "JavaScript", "Linux",
+                                "Python", "Pandas", "Scikit-learn", "XGBoost", "Matplotlib", "BeautifulSoup",
+                                "EasyOCR", "OpenCV", "SciPy", "Docker", "AWS EC2"
                             ].map((t) => (
                                 <li key={t} className="px-3 py-2 rounded-xl border border-neutral-800 bg-neutral-900/60">{t}</li>
                             ))}
