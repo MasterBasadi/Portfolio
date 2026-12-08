@@ -69,7 +69,7 @@ export default function Portfolio() {
                             CS @ Carleton
                         </h1>
                         <p className="mt-4 text-neutral-300">
-                            I enjoy building systems that turn messy data into insight. I recently built NFLRadar, an AI model that predicts NFL game outcomes using real stats and XGBoost. Now I’m diving into machine learning, and statistics.
+                            I enjoy building systems that turn messy data into insight. I recently built CarryCheck, an scoring model that classifies Valorant game data using real stats and OpenCV.
                         </p>
                         <div className="mt-6 flex flex-wrap gap-3">
                             <a
@@ -154,7 +154,7 @@ export default function Portfolio() {
             <section id="about" className="max-w-5xl mx-auto px-4 py-12">
                 <h2 className="text-2xl md:text-3xl font-semibold">About</h2>
                 <p className="mt-4 text-neutral-300 leading-relaxed">
-                    Computer Science @ Carleton — passionate about AI, data science, and algorithmic systems. I’m building a foundation in ML and software engineering to eventually work on smarter, data-driven products.
+                    Computer Science @ Carleton. I'm passionate about AI, data science, and algorithmic systems. I’m building a foundation in ML and software engineering to eventually work on smarter, data-driven products.
                 </p>
             </section>
 
